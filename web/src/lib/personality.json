@@ -1,0 +1,17 @@
+{
+  "id": "organic-warm",
+  "label": "Organic Warm",
+  "primary": "#C45A3A",
+  "secondary": "#E8C39E",
+  "ink": "#2D1B0E",
+  "paper": "#FAF3E7",
+  "accent": "#5C7A3A",
+  "font": "'Recoleta', 'Source Serif', Georgia",
+  "rules": "rounded 16px corners, terracotta + cream + olive, hand-drawn 1px borders (slight wobble), leaf SVG dividers, no shadows, large readable type",
+  "mood": "grounded, kind, slow",
+  "best_for": [
+    "aegis-genomics",
+    "aetheria",
+    "proof-of-mind"
+  ]
+}
